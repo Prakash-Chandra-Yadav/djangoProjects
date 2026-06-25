@@ -1,1 +1,1 @@
-##this project consists of the multiple django apps
+#this project consists of the multiple django apps
