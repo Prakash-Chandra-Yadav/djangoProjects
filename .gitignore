@@ -1,0 +1,15 @@
+# Virtual environment
+   .venv/
+   venv/
+   env/
+
+   # Python cache files
+   __pycache__/
+   *.pyc
+
+   # Django specific
+   *.sqlite3
+   db.sqlite3
+
+   # Environment variables (if you use them later)
+   .env
